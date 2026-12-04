@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grand Opening — Yaa’s Coffee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+</head>
+<body class="lock">
+
+<!-- Isi website diambil dari config.js. Jangan tulis data acara di sini. -->
+
+<div id="cover">
+  <span class="ring" style="width:130vmax;height:130vmax"></span>
+  <span class="ring" style="width:90vmax;height:90vmax"></span>
+  <div class="logo logo-shadow" data-logo="static"></div>
+  <p class="eyebrow" id="cPre"></p>
+  <h1 id="cTitle"></h1>
+  <small id="cTo"></small>
+  <p class="guest" id="guest">Tamu Undangan</p>
+  <button class="btn" id="open"></button>
+</div>
+
+<div id="stage">
+  <div class="logo" id="stageLogo" data-logo="layers"></div>
+  <h2 id="stageTitle"></h2>
+</div>
+
+<button id="snd" aria-label="Musik">♪</button>
+
+<main>
+<section id="hero" data-sec="hero">
+  <span class="orb" style="width:520px;height:520px;top:-180px;right:-220px"></span>
+  <span class="orb" style="width:340px;height:340px;bottom:-120px;left:-160px"></span>
+  <div class="wrap">
+    <div class="logo logo-shadow" data-logo="static"></div>
+    <p class="eyebrow hh" id="hPre"></p>
+    <h1 id="hTitle"></h1>
+    <p class="date-line hh" id="hDate" style="display:none"></p>
+    <div class="gold-line hh"></div>
+    <p class="tag hh" id="hTag"></p>
+  </div>
+</section>
+
+<section class="welcome alt" data-sec="sambutan"><div class="wrap">
+  <p class="eyebrow" data-r id="wTitle"></p>
+  <div class="gold-line" data-r></div>
+  <div id="wBody"></div>
+</div></section>
+
+<section data-sec="countdown" id="secCd"><div class="wrap">
+  <p class="eyebrow" data-r>Menuju Hari Bahagia</p>
+  <h2 data-r id="cdTitle"></h2>
+  <div class="cd" data-r id="cd">
+    <div><b>00</b><span>Hari</span></div><div><b>00</b><span>Jam</span></div>
+    <div><b>00</b><span>Menit</span></div><div><b>00</b><span>Detik</span></div>
+  </div>
+  <p id="cdMsg" data-r></p>
+</div></section>
+
+<section class="alt" data-sec="detail"><div class="wrap">
+  <p class="eyebrow" data-r>Event Details</p>
+  <h2 data-r>Detail Acara</h2>
+  <div class="info">
+    <div data-r><p class="eyebrow">Hari &amp; Tanggal</p><h3 id="dDate"></h3></div>
+    <div data-r><p class="eyebrow">Waktu</p><h3 id="dTime"></h3></div>
+    <div data-r><p class="eyebrow">Lokasi</p><h3 id="dVenue"></h3><p class="muted" id="dAddr"></p></div>
+  </div>
+</div></section>
+
+<section data-sec="rundown"><div class="wrap">
+  <p class="eyebrow" data-r>Rundown</p>
+  <h2 data-r>Susunan Acara</h2>
+  <div class="tl" id="tl"><div class="line"><i></i></div></div>
+  <p class="note" id="rNote" data-r></p>
+</div></section>
+
+<section class="alt" data-sec="galeri"><div class="wrap" style="max-width:980px">
+  <p class="eyebrow" data-r>Gallery</p>
+  <h2 data-r id="gTitle"></h2>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section class="loc" data-sec="lokasi"><div class="wrap">
+  <svg viewBox="0 0 24 24" data-r><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+  <p class="eyebrow" data-r>Lokasi</p>
+  <div class="gold-line" data-r></div>
+  <h3 data-r id="lVenue"></h3>
+  <p data-r id="lAddr" style="margin-top:12px"></p>
+  <p data-r id="lNote" class="muted" style="margin-top:14px;font-family:var(--serif);font-style:italic;font-size:1.25rem"></p>
+  <p data-r id="lIg" style="margin-top:22px"></p>
+</div></section>
+
+<section class="alt" data-sec="rsvp"><div class="wrap">
+  <p class="eyebrow" data-r>RSVP</p>
+  <h2 data-r>Konfirmasi Kehadiran</h2>
+  <form class="rsvp" id="rsvp" data-r>
+    <div><label for="n">Nama Tamu</label><input id="n" required></div>
+    <div><label>Kehadiran</label><div class="seg">
+      <label><input type="radio" name="a" value="hadir" checked>Hadir</label>
+      <label><input type="radio" name="a" value="tidak">Tidak Hadir</label></div></div>
+    <div><label for="j">Jumlah Tamu</label><select id="j"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+    <div><label for="m">Pesan (opsional)</label><textarea id="m" rows="3"></textarea></div>
+    <button class="btn" type="submit">Konfirmasi</button>
+    <p class="muted" id="rNoteInfo" style="text-align:center;font-size:.8rem"></p>
+    <p id="note"></p>
+  </form>
+</div></section>
+</main>
+
+<section id="closing" data-sec="penutup"><div class="wrap">
+  <div class="logo" data-logo="static" data-r></div>
+  <div class="gold-line" data-r></div>
+  <div id="clBody"></div>
+  <small data-r id="clTag"></small>
+</div></section>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
