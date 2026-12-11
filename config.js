@@ -81,7 +81,7 @@ const CONFIG = {
     { jam: "16.00", acara: "Potong pita" },
     { jam: "19.00 – 22.00", acara: "Live band + afterparty" }
   ],
-  catatanRundown: "Pakai hashtag #grandopeningYAASCOFFEE saat meng-upload foto dan menangkan doorprizenya!", // Boleh dikosongkan ""
+  catatanRundown: "Pakai hashtag #grandopeningYAASCOFFEE saat meng-upload foto dan tag akun IG @yaascoffee.id untuk mendapatkan diskon 10% dan menangkan doorprizenya!", // Boleh dikosongkan ""
 
   /* ---------------------------------------------------------------
      6. INSTAGRAM (tulis tanpa tanda @). Kosongkan "" untuk menyembunyikan
