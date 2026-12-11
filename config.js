@@ -31,8 +31,8 @@ const CONFIG = {
      Kosongkan tanggal ("") jika belum ditentukan. Maka website akan menulis
      "Tanggal acara akan segera diumumkan" dan menyembunyikan countdown.
      --------------------------------------------------------------- */
-  tanggal: "",            // <-- ISI DI SINI saat tanggal sudah pasti, contoh: "2026-12-20"
-  jamMulai: "10:00",      // Jam acara dimulai (dipakai juga untuk countdown)
+  tanggal: "2026-12-12",            // <-- ISI DI SINI saat tanggal sudah pasti, contoh: "2026-12-20"
+  jamMulai: "16:00",      // Jam acara dimulai (dipakai juga untuk countdown)
   jamSelesai: "22:00",    // Jam acara selesai (boleh dikosongkan "")
   zonaWaktu: "WIB",       // Pilihan: "WIB", "WITA", atau "WIT"
 
@@ -78,9 +78,8 @@ const CONFIG = {
      Jika daftar dikosongkan ( [] ), bagian rundown otomatis disembunyikan.
      --------------------------------------------------------------- */
   rundown: [
-    { jam: "10.00 – 11.00", acara: "Potong tumpeng dan pita" },
-    { jam: "12.00 – 13.00", acara: "Makan siang bersama" },
-    { jam: "14.00 – 22.00", acara: "Live band + afterparty" }
+    { jam: "16.00", acara: "Potong pita" },
+    { jam: "19.00 – 22.00", acara: "Live band + afterparty" }
   ],
   catatanRundown: "Pakai hashtag #grandopeningYAASCOFFEE saat meng-upload foto dan menangkan doorprizenya!", // Boleh dikosongkan ""
 
